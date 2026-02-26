@@ -1,0 +1,35 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+# Maven build output
+/target/
+
+# Gradle build output
+/build/
+/.gradle/
+/out/
+
+# Spring Boot specific
+*.log
+*.tmp
+*.bak
+*.swp
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+### VS Code ###
+.vscode/
