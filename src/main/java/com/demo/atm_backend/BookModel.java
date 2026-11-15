@@ -1,5 +1,7 @@
 package com.demo.atm_backend;
 
+// bank application
+
 
 import jakarta.persistence.*;
 
